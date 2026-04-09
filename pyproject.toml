@@ -1,0 +1,27 @@
+# pptx-retheme workspace
+# This is a working directory for the pptx-retheme-skill, not an installable package.
+#
+# Quick setup:
+#   python3 -m venv .venv
+#   .venv/bin/pip install -r requirements.txt
+#   .venv/bin/playwright install chromium
+#
+# Or use uv:
+#   uv venv
+#   uv pip install -r requirements.txt
+#   .venv/bin/playwright install chromium
+
+[project]
+name = "pptx-retheme-workspace"
+version = "1.0.0"
+description = "Working directory for PPTX retheming - dependencies for the pptx-retheme-skill"
+requires-python = ">=3.9"
+license = "MIT"
+
+dependencies = [
+    "python-pptx>=0.6.21",
+    "lxml>=4.9.0",
+    "Pillow>=9.0.0",
+    "requests>=2.28.0",
+    "playwright>=1.40.0",
+]

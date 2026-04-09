@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Output files
+*.pptx.bak
+
+# Client discovery artifacts (keep configs, ignore temp files)
+# Structure: {project}/{client}/assets/
+**/assets/images/screenshot.png
+**/assets/discovery.log
+**/assets/colors.json
+**/assets/discovery_summary.json
+**/assets/images/candidates/

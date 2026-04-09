@@ -1,0 +1,8 @@
+# Core dependencies for pptx-retheme-skill
+python-pptx>=0.6.21
+lxml>=4.9.0
+Pillow>=9.0.0
+requests>=2.28.0
+
+# Brand discovery (requires: playwright install chromium)
+playwright>=1.40.0

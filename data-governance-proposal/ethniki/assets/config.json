@@ -1,0 +1,20 @@
+{
+  "client_name": "Εθνική Ασφαλιστική",
+  "website": "https://www.ethnikiasfalistiki.gr",
+  "brand_colors": [
+    "97A4C6",
+    "0A5BAC"
+  ],
+  "logo_file": "images/logo.png",
+  "theme_name": "Εθνική Ασφαλιστική",
+  "text_replacements": {
+    "People Cert": "Εθνική Ασφαλιστική",
+    "PeopleCert": "Εθνική Ασφαλιστική",
+    "PEOPLE CERT": "ΕΘΝΙΚΗ ΑΣΦΑΛΙΣΤΙΚΗ"
+  },
+  "logo_keywords": [
+    "logo"
+  ],
+  "notes": "Discovered from https://www.ethnikiasfalistiki.gr",
+  "discovered_at": "2026-04-09T22:02:23.017515"
+}
