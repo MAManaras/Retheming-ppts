@@ -1,0 +1,21 @@
+{
+  "client_name": "Piraeus Bank",
+  "website": "https://www.piraeusbank.gr",
+  "brand_colors": [
+    "002F30",
+    "AAA50A"
+  ],
+  "logo_file": "images/logo.png",
+  "theme_name": "Piraeus Bank",
+  "text_replacements": {
+    "People Cert": "Piraeus Bank",
+    "PEOPLE CERT": "PIRAEUS BANK",
+    "PeopleCert": "Piraeus Bank",
+    "PEOPLECERT": "PIRAEUS BANK"
+  },
+  "logo_keywords": [
+    "logo"
+  ],
+  "notes": "Discovered from https://www.piraeusbank.gr",
+  "discovered_at": "2026-04-14T19:51:37.028140"
+}
