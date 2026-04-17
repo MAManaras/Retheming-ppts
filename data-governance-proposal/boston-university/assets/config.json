@@ -1,0 +1,25 @@
+{
+  "client_name": "Boston University",
+  "website": "https://www.bu.edu",
+  "brand_colors": [
+    "7A0000",
+    "CC0000",
+    "E84040",
+    "F2A0A0",
+    "FFFFFF"
+  ],
+  "logo_file": "images/logo.png",
+  "theme_name": "Boston University",
+  "text_replacements": {
+    "Εθνική Ασφαλιστική": "Boston University",
+    "ΕΘΝΙΚΗ ΑΣΦΑΛΙΣΤΙΚΗ": "BOSTON UNIVERSITY",
+    "Ethniki Asfalistiki": "Boston University",
+    "Accenture": "Boston University",
+    "Ethniki": "Boston University"
+  },
+  "logo_keywords": [
+    "logo"
+  ],
+  "notes": "Discovered from https://www.bu.edu, expanded red palette for visual depth",
+  "discovered_at": "2026-04-15T19:05:02.600953"
+}

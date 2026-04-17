@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Color Mapping — Boston University Retheme</title>
+<style>
+  body { font-family: 'Segoe UI', Arial, sans-serif; background: #f5f5f5; margin: 2rem; color: #333; }
+  h1 { margin-bottom: 0.5rem; }
+  h2 { margin-top: 2rem; color: #555; }
+  .subtitle { color: #777; margin-bottom: 2rem; }
+  .logo-section { display: flex; align-items: center; gap: 2rem; margin: 1.5rem 0; padding: 1.5rem; background: white; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+  .logo-section img { max-height: 80px; }
+  .logo-label { font-weight: 600; font-size: 0.9rem; color: #777; margin-bottom: 0.5rem; }
+  table { border-collapse: collapse; width: 100%; max-width: 950px; background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+  th { background: #eee; text-align: left; padding: 10px 14px; font-size: 0.85rem; text-transform: uppercase; color: #666; }
+  td { padding: 6px 14px; border-top: 1px solid #eee; vertical-align: middle; }
+  .swatch { display: inline-block; width: 40px; height: 22px; border-radius: 4px; border: 1px solid rgba(0,0,0,0.15); vertical-align: middle; margin-right: 8px; }
+  .arrow { font-size: 1.2rem; color: #aaa; text-align: center; }
+  .hex { font-family: 'Consolas', monospace; font-size: 0.85rem; }
+  .group-header td { background: #f9f9f9; font-weight: 600; color: #555; border-top: 2px solid #ddd; }
+  .preserved td { color: #999; }
+  .text-section { margin: 1.5rem 0; padding: 1.5rem; background: white; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); max-width: 950px; }
+  .text-section table { box-shadow: none; }
+  .brand-colors { display: flex; gap: 1rem; margin: 1rem 0; flex-wrap: wrap; }
+  .brand-chip { padding: 12px 20px; border-radius: 6px; color: white; font-weight: 600; font-family: monospace; text-shadow: 0 1px 2px rgba(0,0,0,0.3); min-width: 120px; text-align: center; }
+</style>
+</head>
+<body>
+
+<h1>Boston University — Retheme Preview</h1>
+<p class="subtitle">Source: Accenture_ETHNIKI_ASFALISTIKI_DATA_GOVERNANCE_RFP_RESPONSE.pptx</p>
+
+<h2>Logo</h2>
+<div class="logo-section">
+  <div>
+    <div class="logo-label">New Logo</div>
+    <img src="images/logo.png" alt="Boston University logo">
+  </div>
+  <div>
+    <div class="logo-label">Client</div>
+    <div style="font-size: 1.3rem; font-weight: 600;">Boston University</div>
+  </div>
+</div>
+
+<h2>Brand Palette (5 tones)</h2>
+<div class="brand-colors">
+  <div class="brand-chip" style="background: #7A0000;">#7A0000<br><small>Dark Red</small></div>
+  <div class="brand-chip" style="background: #CC0000;">#CC0000<br><small>BU Red</small></div>
+  <div class="brand-chip" style="background: #E84040;">#E84040<br><small>Medium Red</small></div>
+  <div class="brand-chip" style="background: #F2A0A0;">#F2A0A0<br><small>Light Rose</small></div>
+  <div class="brand-chip" style="background: #FFFFFF; color: #333; border: 2px solid #ddd; text-shadow: none;">#FFFFFF<br><small>White</small></div>
+</div>
+
+<h2>Color Mapping (Source → Target)</h2>
+<table>
+  <tr><th>Source Color</th><th></th><th>Target Color</th><th>Luminance</th></tr>
+
+  <!-- Group: Dark Red #7A0000 -->
+  <tr class="group-header"><td colspan="4">→ Dark Red (#7A0000) — darkest source colors (L &lt; 0.13)</td></tr>
+  <tr><td><span class="swatch" style="background:#000088"></span><span class="hex">#000088</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#7A0000"></span><span class="hex">#7A0000</span></td><td>0.04 → 0.10</td></tr>
+  <tr><td><span class="swatch" style="background:#002060"></span><span class="hex">#002060</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#7A0000"></span><span class="hex">#7A0000</span></td><td>0.12 → 0.10</td></tr>
+  <tr><td><span class="swatch" style="background:#0E193E"></span><span class="hex">#0E193E</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#7A0000"></span><span class="hex">#7A0000</span></td><td>0.10 → 0.10</td></tr>
+  <tr><td><span class="swatch" style="background:#11152A"></span><span class="hex">#11152A</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#7A0000"></span><span class="hex">#7A0000</span></td><td>0.08 → 0.10</td></tr>
+  <tr><td><span class="swatch" style="background:#2E065D"></span><span class="hex">#2E065D</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#7A0000"></span><span class="hex">#7A0000</span></td><td>0.08 → 0.10</td></tr>
+  <tr><td><span class="swatch" style="background:#2F0037"></span><span class="hex">#2F0037</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#7A0000"></span><span class="hex">#7A0000</span></td><td>0.05 → 0.10</td></tr>
+  <tr><td><span class="swatch" style="background:#43026C"></span><span class="hex">#43026C</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#7A0000"></span><span class="hex">#7A0000</span></td><td>0.09 → 0.10</td></tr>
+  <tr><td><span class="swatch" style="background:#460073"></span><span class="hex">#460073</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#7A0000"></span><span class="hex">#7A0000</span></td><td>0.09 → 0.10</td></tr>
+  <tr><td><span class="swatch" style="background:#4A02B8"></span><span class="hex">#4A02B8</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#7A0000"></span><span class="hex">#7A0000</span></td><td>0.12 → 0.10</td></tr>
+  <tr><td colspan="4" style="color:#999; font-style:italic;">... and 4 more dark colors</td></tr>
+
+  <!-- Group: BU Red #CC0000 -->
+  <tr class="group-header"><td colspan="4">→ BU Red (#CC0000) — medium-dark source colors (L 0.13–0.27)</td></tr>
+  <tr><td><span class="swatch" style="background:#003ABF"></span><span class="hex">#003ABF</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#CC0000"></span><span class="hex">#CC0000</span></td><td>0.22 → 0.17</td></tr>
+  <tr><td><span class="swatch" style="background:#0041F0"></span><span class="hex">#0041F0</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#CC0000"></span><span class="hex">#CC0000</span></td><td>0.25 → 0.17</td></tr>
+  <tr><td><span class="swatch" style="background:#0D355E"></span><span class="hex">#0D355E</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#CC0000"></span><span class="hex">#CC0000</span></td><td>0.19 → 0.17</td></tr>
+  <tr><td><span class="swatch" style="background:#172B4D"></span><span class="hex">#172B4D</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#CC0000"></span><span class="hex">#CC0000</span></td><td>0.16 → 0.17</td></tr>
+  <tr><td><span class="swatch" style="background:#1F3762"></span><span class="hex">#1F3762</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#CC0000"></span><span class="hex">#CC0000</span></td><td>0.21 → 0.17</td></tr>
+  <tr><td><span class="swatch" style="background:#7603C4"></span><span class="hex">#7603C4</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#CC0000"></span><span class="hex">#CC0000</span></td><td>0.16 → 0.17</td></tr>
+  <tr><td><span class="swatch" style="background:#A100FF"></span><span class="hex">#A100FF</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#CC0000"></span><span class="hex">#CC0000</span></td><td>0.21 → 0.17</td></tr>
+  <tr><td><span class="swatch" style="background:#C00000"></span><span class="hex">#C00000</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#CC0000"></span><span class="hex">#CC0000</span></td><td>0.16 → 0.17</td></tr>
+  <tr><td><span class="swatch" style="background:#FF0000"></span><span class="hex">#FF0000</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#CC0000"></span><span class="hex">#CC0000</span></td><td>0.21 → 0.17</td></tr>
+  <tr><td colspan="4" style="color:#999; font-style:italic;">... and 14 more colors</td></tr>
+
+  <!-- Group: Medium Red #E84040 -->
+  <tr class="group-header"><td colspan="4">→ Medium Red (#E84040) — mid-range source colors (L 0.28–0.55)</td></tr>
+  <tr><td><span class="swatch" style="background:#004DFF"></span><span class="hex">#004DFF</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#E84040"></span><span class="hex">#E84040</span></td><td>0.29 → 0.39</td></tr>
+  <tr><td><span class="swatch" style="background:#006699"></span><span class="hex">#006699</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#E84040"></span><span class="hex">#E84040</span></td><td>0.33 → 0.39</td></tr>
+  <tr><td><span class="swatch" style="background:#2E5395"></span><span class="hex">#2E5395</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#E84040"></span><span class="hex">#E84040</span></td><td>0.31 → 0.39</td></tr>
+  <tr><td><span class="swatch" style="background:#44546A"></span><span class="hex">#44546A</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#E84040"></span><span class="hex">#E84040</span></td><td>0.32 → 0.39</td></tr>
+  <tr><td><span class="swatch" style="background:#4472C4"></span><span class="hex">#4472C4</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#E84040"></span><span class="hex">#E84040</span></td><td>0.43 → 0.39</td></tr>
+  <tr><td><span class="swatch" style="background:#008EFF"></span><span class="hex">#008EFF</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#E84040"></span><span class="hex">#E84040</span></td><td>0.47 → 0.39</td></tr>
+  <tr><td><span class="swatch" style="background:#FF50A0"></span><span class="hex">#FF50A0</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#E84040"></span><span class="hex">#E84040</span></td><td>0.48 → 0.39</td></tr>
+  <tr><td><span class="swatch" style="background:#FF6600"></span><span class="hex">#FF6600</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#E84040"></span><span class="hex">#E84040</span></td><td>0.50 → 0.39</td></tr>
+  <tr><td><span class="swatch" style="background:#F26B43"></span><span class="hex">#F26B43</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#E84040"></span><span class="hex">#E84040</span></td><td>0.52 → 0.39</td></tr>
+  <tr><td colspan="4" style="color:#999; font-style:italic;">... and 18 more mid-range colors</td></tr>
+
+  <!-- Group: Light Rose #F2A0A0 -->
+  <tr class="group-header"><td colspan="4">→ Light Rose (#F2A0A0) — light source colors (L 0.56–0.84)</td></tr>
+  <tr><td><span class="swatch" style="background:#5B9BD5"></span><span class="hex">#5B9BD5</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#F2A0A0"></span><span class="hex">#F2A0A0</span></td><td>0.57 → 0.70</td></tr>
+  <tr><td><span class="swatch" style="background:#29BA74"></span><span class="hex">#29BA74</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#F2A0A0"></span><span class="hex">#F2A0A0</span></td><td>0.59 → 0.70</td></tr>
+  <tr><td><span class="swatch" style="background:#70AD47"></span><span class="hex">#70AD47</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#F2A0A0"></span><span class="hex">#F2A0A0</span></td><td>0.60 → 0.70</td></tr>
+  <tr><td><span class="swatch" style="background:#92D050"></span><span class="hex">#92D050</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#F2A0A0"></span><span class="hex">#F2A0A0</span></td><td>0.73 → 0.70</td></tr>
+  <tr><td><span class="swatch" style="background:#ED7D31"></span><span class="hex">#ED7D31</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#F2A0A0"></span><span class="hex">#F2A0A0</span></td><td>0.56 → 0.70</td></tr>
+  <tr><td><span class="swatch" style="background:#FFC000"></span><span class="hex">#FFC000</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#F2A0A0"></span><span class="hex">#F2A0A0</span></td><td>0.75 → 0.70</td></tr>
+  <tr><td><span class="swatch" style="background:#F1C41A"></span><span class="hex">#F1C41A</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#F2A0A0"></span><span class="hex">#F2A0A0</span></td><td>0.76 → 0.70</td></tr>
+  <tr><td><span class="swatch" style="background:#D999FF"></span><span class="hex">#D999FF</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#F2A0A0"></span><span class="hex">#F2A0A0</span></td><td>0.68 → 0.70</td></tr>
+  <tr><td><span class="swatch" style="background:#ECCCFF"></span><span class="hex">#ECCCFF</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#F2A0A0"></span><span class="hex">#F2A0A0</span></td><td>0.84 → 0.70</td></tr>
+  <tr><td colspan="4" style="color:#999; font-style:italic;">... and 12 more light colors</td></tr>
+
+  <!-- Group: White -->
+  <tr class="group-header"><td colspan="4">→ White (#FFFFFF) — very light source colors (L &gt; 0.85)</td></tr>
+  <tr><td><span class="swatch" style="background:#CCECFF"></span><span class="hex">#CCECFF</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#FFFFFF; border-color:#ccc"></span><span class="hex">#FFFFFF</span></td><td>0.90 → 1.00</td></tr>
+  <tr><td><span class="swatch" style="background:#E6DCFF"></span><span class="hex">#E6DCFF</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#FFFFFF; border-color:#ccc"></span><span class="hex">#FFFFFF</span></td><td>0.88 → 1.00</td></tr>
+  <tr><td><span class="swatch" style="background:#FFFF00"></span><span class="hex">#FFFF00</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#FFFFFF; border-color:#ccc"></span><span class="hex">#FFFFFF</span></td><td>0.93 → 1.00</td></tr>
+  <tr><td><span class="swatch" style="background:#FEFDE7"></span><span class="hex">#FEFDE7</span></td><td class="arrow">→</td><td><span class="swatch" style="background:#FFFFFF; border-color:#ccc"></span><span class="hex">#FFFFFF</span></td><td>0.99 → 1.00</td></tr>
+
+  <!-- Preserved -->
+  <tr class="group-header"><td colspan="4">Preserved (neutrals — black, white, greys) — 25 colors</td></tr>
+  <tr class="preserved"><td><span class="swatch" style="background:#000000"></span><span class="hex">#000000</span></td><td class="arrow">—</td><td>no change</td><td></td></tr>
+  <tr class="preserved"><td><span class="swatch" style="background:#FFFFFF; border-color:#ccc"></span><span class="hex">#FFFFFF</span></td><td class="arrow">—</td><td>no change</td><td></td></tr>
+  <tr class="preserved"><td><span class="swatch" style="background:#808080"></span><span class="hex">#808080</span> and other greys</td><td class="arrow">—</td><td>no change</td><td></td></tr>
+</table>
+
+<h2>Text Replacements</h2>
+<div class="text-section">
+  <table>
+    <tr><th>Find</th><th></th><th>Replace With</th></tr>
+    <tr><td>Εθνική Ασφαλιστική</td><td class="arrow">→</td><td>Boston University</td></tr>
+    <tr><td>ΕΘΝΙΚΗ ΑΣΦΑΛΙΣΤΙΚΗ</td><td class="arrow">→</td><td>BOSTON UNIVERSITY</td></tr>
+    <tr><td>Ethniki Asfalistiki</td><td class="arrow">→</td><td>Boston University</td></tr>
+    <tr><td>Accenture</td><td class="arrow">→</td><td>Boston University</td></tr>
+    <tr><td>Ethniki</td><td class="arrow">→</td><td>Boston University</td></tr>
+  </table>
+</div>
+
+<h2>Logos to Replace (12 images)</h2>
+<div class="text-section">
+  <ul>
+    <li>image3.emf — Logo EMF (master/layout, keyword match)</li>
+    <li>image18.png — PNG in master/layout</li>
+    <li>image1.emf, image14.emf, image15.emf — Small EMFs in master/layout</li>
+    <li>image11.png — PNG in master/layout</li>
+    <li>image10.emf, image17.emf — Small EMFs in master/layout</li>
+    <li>image19.png — PNG in master/layout (large, 195KB)</li>
+    <li>image16.png — PNG in master/layout</li>
+    <li>image20.png — Slide 0 image</li>
+    <li>image21.emf — Slide 0 image</li>
+  </ul>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Color Mapping — People Cert → Piraeus Bank</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 40px; background: #f5f5f5; }
+  h1 { margin-bottom: 5px; }
+  h2 { color: #555; font-weight: normal; margin-top: 0; }
+  .brand { display: flex; gap: 30px; margin: 20px 0 30px; }
+  .brand-color { display: flex; align-items: center; gap: 10px; }
+  .brand-swatch { width: 60px; height: 60px; border-radius: 8px; border: 1px solid #ccc; }
+  .brand-label { font-size: 16px; font-weight: bold; }
+  table { border-collapse: collapse; width: 100%; max-width: 900px; background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+  th { background: #333; color: white; padding: 12px 16px; text-align: left; }
+  td { padding: 10px 16px; border-bottom: 1px solid #eee; vertical-align: middle; }
+  tr:hover { background: #f9f9f9; }
+  .swatch { width: 40px; height: 40px; border-radius: 6px; border: 1px solid #ccc; display: inline-block; vertical-align: middle; }
+  .arrow { font-size: 20px; color: #999; }
+  .hex { font-family: monospace; font-size: 14px; }
+  .target-teal { background-color: #002F30; }
+  .target-gold { background-color: #AAA50A; }
+</style>
+</head>
+<body>
+
+<h1>Color Mapping Preview</h1>
+<h2>People Cert Proposal → Piraeus Bank</h2>
+
+<div class="brand">
+  <div class="brand-color">
+    <div class="brand-swatch" style="background:#002F30"></div>
+    <div><div class="brand-label">Dark Teal</div><div class="hex">#002F30</div></div>
+  </div>
+  <div class="brand-color">
+    <div class="brand-swatch" style="background:#AAA50A"></div>
+    <div><div class="brand-label">Gold</div><div class="hex">#AAA50A</div></div>
+  </div>
+</div>
+
+<table>
+<thead>
+  <tr>
+    <th>Source Color</th>
+    <th></th>
+    <th></th>
+    <th>→</th>
+    <th>Target Color</th>
+    <th></th>
+  </tr>
+</thead>
+<tbody>
+  <tr><td><div class="swatch" style="background:#000088"></div></td><td class="hex">#000088</td><td>(L=0.04)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#0041F0"></div></td><td class="hex">#0041F0</td><td>(L=0.25)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#004DFF"></div></td><td class="hex">#004DFF</td><td>(L=0.29)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#00530A"></div></td><td class="hex">#00530A</td><td>(L=0.24)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#008EFF"></div></td><td class="hex">#008EFF</td><td>(L=0.47)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#00BAFF"></div></td><td class="hex">#00BAFF</td><td>(L=0.59)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#00D700"></div></td><td class="hex">#00D700</td><td>(L=0.60)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#00F3FF"></div></td><td class="hex">#00F3FF</td><td>(L=0.75)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#00FF00"></div></td><td class="hex">#00FF00</td><td>(L=0.72)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#00FF7D"></div></td><td class="hex">#00FF7D</td><td>(L=0.75)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#0563C1"></div></td><td class="hex">#0563C1</td><td>(L=0.34)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#0E193E"></div></td><td class="hex">#0E193E</td><td>(L=0.10)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#0E2841"></div></td><td class="hex">#0E2841</td><td>(L=0.14)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#0E355F"></div></td><td class="hex">#0E355F</td><td>(L=0.19)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#0E3661"></div></td><td class="hex">#0E3661</td><td>(L=0.19)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#0F9ED5"></div></td><td class="hex">#0F9ED5</td><td>(L=0.52)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#156082"></div></td><td class="hex">#156082</td><td>(L=0.32)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#196B24"></div></td><td class="hex">#196B24</td><td>(L=0.33)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#1D3686"></div></td><td class="hex">#1D3686</td><td>(L=0.21)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#2800FF"></div></td><td class="hex">#2800FF</td><td>(L=0.11)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#374151"></div></td><td class="hex">#374151</td><td>(L=0.25)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#380089"></div></td><td class="hex">#380089</td><td>(L=0.09)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#44546A"></div></td><td class="hex">#44546A</td><td>(L=0.32)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#4472C4"></div></td><td class="hex">#4472C4</td><td>(L=0.43)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#460073"></div></td><td class="hex">#460073</td><td>(L=0.09)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#467886"></div></td><td class="hex">#467886</td><td>(L=0.43)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#4EA72E"></div></td><td class="hex">#4EA72E</td><td>(L=0.55)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#5B9BD5"></div></td><td class="hex">#5B9BD5</td><td>(L=0.57)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#5F0095"></div></td><td class="hex">#5F0095</td><td>(L=0.12)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#70AD47"></div></td><td class="hex">#70AD47</td><td>(L=0.60)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#710012"></div></td><td class="hex">#710012</td><td>(L=0.10)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#7100B0"></div></td><td class="hex">#7100B0</td><td>(L=0.14)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#7500C0"></div></td><td class="hex">#7500C0</td><td>(L=0.15)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#7900D7"></div></td><td class="hex">#7900D7</td><td>(L=0.16)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#799AF6"></div></td><td class="hex">#799AF6</td><td>(L=0.60)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#7E00FF"></div></td><td class="hex">#7E00FF</td><td>(L=0.18)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#920026"></div></td><td class="hex">#920026</td><td>(L=0.13)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#954F72"></div></td><td class="hex">#954F72</td><td>(L=0.38)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#96607D"></div></td><td class="hex">#96607D</td><td>(L=0.43)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#A02B93"></div></td><td class="hex">#A02B93</td><td>(L=0.30)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#A100FF"></div></td><td class="hex">#A100FF</td><td>(L=0.21)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#A24212"></div></td><td class="hex">#A24212</td><td>(L=0.33)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#B9FF00"></div></td><td class="hex">#B9FF00</td><td>(L=0.87)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#BD001D"></div></td><td class="hex">#BD001D</td><td>(L=0.17)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#BE82FF"></div></td><td class="hex">#BE82FF</td><td>(L=0.60)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#C04F15"></div></td><td class="hex">#C04F15</td><td>(L=0.39)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#C0571F"></div></td><td class="hex">#C0571F</td><td>(L=0.41)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#C4622E"></div></td><td class="hex">#C4622E</td><td>(L=0.45)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#C86C3C"></div></td><td class="hex">#C86C3C</td><td>(L=0.49)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#CF5417"></div></td><td class="hex">#CF5417</td><td>(L=0.41)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#D89774"></div></td><td class="hex">#D89774</td><td>(L=0.64)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#DCA68B"></div></td><td class="hex">#DCA68B</td><td>(L=0.69)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#E0A78A"></div></td><td class="hex">#E0A78A</td><td>(L=0.69)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#E3B49B"></div></td><td class="hex">#E3B49B</td><td>(L=0.74)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#E97132"></div></td><td class="hex">#E97132</td><td>(L=0.53)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#ED7D31"></div></td><td class="hex">#ED7D31</td><td>(L=0.56)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#EED0C0"></div></td><td class="hex">#EED0C0</td><td>(L=0.84)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#F1C41A"></div></td><td class="hex">#F1C41A</td><td>(L=0.76)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#F26B43"></div></td><td class="hex">#F26B43</td><td>(L=0.52)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#F2AA84"></div></td><td class="hex">#F2AA84</td><td>(L=0.72)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#F6C6AD"></div></td><td class="hex">#F6C6AD</td><td>(L=0.81)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#FBE3D6"></div></td><td class="hex">#FBE3D6</td><td>(L=0.91)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#FF0000"></div></td><td class="hex">#FF0000</td><td>(L=0.21)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#FF3200"></div></td><td class="hex">#FF3200</td><td>(L=0.35)</td><td class="arrow">→</td><td><div class="swatch target-teal"></div></td><td class="hex">#002F30 Dark Teal</td></tr>
+  <tr><td><div class="swatch" style="background:#FF3C0F"></div></td><td class="hex">#FF3C0F</td><td>(L=0.39)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#FF9128"></div></td><td class="hex">#FF9128</td><td>(L=0.63)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#FF9500"></div></td><td class="hex">#FF9500</td><td>(L=0.63)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#FF9966"></div></td><td class="hex">#FF9966</td><td>(L=0.67)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#FFB600"></div></td><td class="hex">#FFB600</td><td>(L=0.72)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#FFC000"></div></td><td class="hex">#FFC000</td><td>(L=0.75)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#FFD42E"></div></td><td class="hex">#FFD42E</td><td>(L=0.82)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#FFEA00"></div></td><td class="hex">#FFEA00</td><td>(L=0.87)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#FFFF00"></div></td><td class="hex">#FFFF00</td><td>(L=0.93)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+  <tr><td><div class="swatch" style="background:#FFFFCC"></div></td><td class="hex">#FFFFCC</td><td>(L=0.99)</td><td class="arrow">→</td><td><div class="swatch target-gold"></div></td><td class="hex">#AAA50A Gold</td></tr>
+</tbody>
+</table>
+
+</body>
+</html>
